@@ -1,0 +1,23 @@
+frontends/qqapp.py
+  f9eb073597af2949 106,108,114-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.15",
+  "base_commit_sha": "fd7bfcd9d3903c6cfb449cccef0898b99d106216",
+  "prompts": {
+    "f9eb073597af2949": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "57c49781-ad69-4f7c-ad26-767855420a0f",
+        "model": "claude-opus-4.7"
+      },
+      "human_author": "Tianye Song",
+      "messages": [],
+      "total_additions": 7,
+      "total_deletions": 2,
+      "accepted_lines": 7,
+      "overriden_lines": 0
+    }
+  }
+}
