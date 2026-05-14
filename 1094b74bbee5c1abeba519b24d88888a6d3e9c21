@@ -1,0 +1,23 @@
+agentmain.py
+  bb16dc4b44eb2f7e 109-137,242,276-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.17",
+  "base_commit_sha": "1094b74bbee5c1abeba519b24d88888a6d3e9c21",
+  "prompts": {
+    "bb16dc4b44eb2f7e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34883b3-1628-4fbd-846a-8ce548977c59",
+        "model": "unknown"
+      },
+      "human_author": "Tianye Song",
+      "messages": [],
+      "total_additions": 39,
+      "total_deletions": 6,
+      "accepted_lines": 36,
+      "overriden_lines": 0
+    }
+  }
+}
